@@ -1,9 +1,5 @@
 <h1 align="center">
-  SimpleVLN: Towards Simple and Frontier Vision-Language Navigation With Native MLLMs
-</h1>
-
-<h1 align="center">
-  🎉 🎉 ICLR 2027 🎉 🎉
+  [ICLR 2027] SimpleVLN: Towards Simple and Frontier Vision-Language Navigation With Native MLLMs
 </h1>
 
 <p align="center">
