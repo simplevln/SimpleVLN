@@ -2,6 +2,10 @@
   SimpleVLN: Towards Simple and Frontier Vision-Language Navigation With Native MLLMs
 </h1>
 
+<h1 align="center">
+  🎉 🎉 ICLR 2027 🎉 🎉
+</h1>
+
 <p align="center">
   <a href="https://simplevln.github.io/"><img src="https://img.shields.io/badge/Homepage-SimpleVLN-blue" alt="Homepage"></a>
   <a href="https://arxiv.org/abs/2610.23203"><img src="https://img.shields.io/badge/arXiv-2610.23203-red" alt="arXiv"></a>
